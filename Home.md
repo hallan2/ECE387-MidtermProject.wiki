@@ -14,4 +14,4 @@ The original source code can be found at https://github.com/MaximIntegratedRefDe
 In addition to the MAXREFDES117# board I also used an Arduino Liquid Crystal Display.
 I used the Arduino "Hello World!" LCD example as a reference for my circuit and code.
 
-Link to video of my project: 
+Link to video of my project: https://youtu.be/JMd1W7DZ0UM
